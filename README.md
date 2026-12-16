@@ -29,3 +29,8 @@ If you want to build the all.build.js minified file for delivery/publishing this
 
 Thanks!
 
+## Setup on Crige
+
+This repository is a copy of https://github.com/pkalogiros/AudioMass (AudioMass), packaged so it can be added from the Crige marketplace. No build step is needed. The app is the `src` folder, and `src/index.html` is the page that is served.
+
+Licence: MIT. See the LICENSE file and THIRD_PARTY_NOTICES.md (bundled libraries keep their own licences). The LICENSE file starts at the MIT License text; the two lines that came before it in the original (saying the original code is MIT and pointing to the third-party notices) are kept here: AudioMass original code is licensed under the MIT License. Bundled third-party libraries keep their own licenses.
